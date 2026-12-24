@@ -1,7 +1,7 @@
 // Keeps the game on the device, so the app installed from the website opens offline.
 // build.mjs puts the build's own name in place of the name below: a new build means a new
 // cache, so the next visit online fetches the new game and drops the old one.
-const CACHE = 'runehold-0.2.0-494490d419'
+const CACHE = 'runehold-0.2.1-8642565813'
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-mask.png']
 
 self.addEventListener('install', (e) => {
