@@ -1,10 +1,10 @@
 // Keeps the game on the device, so the app installed from the website opens offline.
 // build.mjs puts the build's own name in place of the name below: a new build means a new
 // cache, so the next visit online fetches the new game and drops the old one.
-const CACHE = 'runehold-0.5.4-9cb4c58af1'
+const CACHE = 'runehold-0.5.5-371d47e527'
 // The first ten signs of the game file's SHA-1 (build.mjs).
-const STAMP = '47352398fd'
-const SIZE = Number('19752411')
+const STAMP = 'e945070077'
+const SIZE = Number('22842264')
 const REST = ['manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-mask.png']
 
 // The game file of this very build. The browser and the website's own stores may still hold the
